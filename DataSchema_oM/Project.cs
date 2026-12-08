@@ -36,9 +36,5 @@ namespace BH.oM.DataSchema
                      "Derivation: Not read from the model. " +
                      "Aliases: job number, project code.")]
         public virtual string Number { get; set; } = "";
-
-        [Description("Long-form marketing narrative describing the project, its scope and Buro Happolds role; free text that can run to several paragraphs and may be null. Example: Buro Happold was appointed to manage the Environmental Impact Assessment (EIA) process and prepare the Environmental Statement (ES) for 101 Prince of Wales Drive. The development provides over 800 homes alongside commercial, financial and education spaces across 12 buildings.")]
-        [DisplayText("Marketing Project Description")]
-        public virtual string MarketingProjectDescription { get; set; } = "";
     }
 }
