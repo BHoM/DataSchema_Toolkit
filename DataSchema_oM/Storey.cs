@@ -56,6 +56,11 @@ namespace BH.oM.DataSchema
         [Area]
         public virtual double? RoofArea { get; set; }
 
+        [Description("Total area of floor slabs at or above the main roof level, including pop-ups. Null when there are no floor slabs; 0 only when slabs exist but none are at roof level. Derivation: Same calculation as NonRoofArea, summing slabs at or above the roof level. Edge cases: A roof plant level with at least 50% of the area of the level below becomes the roof; the main roof beneath it counts as non-roof. Set-back and podium roofs are not counted here. Structural roofs are modelled as Revit Floors in BH models. Aliases: roof area, roof slab area.")]
+        [Area]
+        [DisplayText("Roof slab area")]
+        public virtual double? ExampleRoofArea { get; set; }
+
         [Description("Testing pass 1.")]
         [Area]
         [DisplayText("Roof slab area")]
