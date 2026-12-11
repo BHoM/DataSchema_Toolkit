@@ -55,5 +55,10 @@ namespace BH.oM.DataSchema
                      "Aliases: roof area, roof slab area.")]
         [Area]
         public virtual double? RoofArea { get; set; }
+
+        [Description("Testing pass 1.")]
+        [Area]
+        [DisplayText("Roof slab area")]
+        public virtual int? TestProperty { get; set; }
     }
 }
